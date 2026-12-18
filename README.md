@@ -1,0 +1,1 @@
+# skidki90-temu-cards
